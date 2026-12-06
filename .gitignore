@@ -1,0 +1,38 @@
+# Gizli anahtarlar
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Kişisel / çalışma zamanı verileri
+logs/
+notes/
+*.log
+
+# Ses ve medya (örnek ekran görüntüleri docs/ altında tutulur)
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+!docs/**/*.jpg
+
+# İlk çalıştırmada indirilen model (yeniden indirilir)
+models/
+
+# Yedekler / editör / işletim sistemi
+*.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

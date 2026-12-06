@@ -1,0 +1,143 @@
+app:
+  default_mode: STREET
+  log_level: INFO
+  user_name: ""
+  persona: TEKNIK
+actions:
+  confirm_risky: true
+  enabled: true
+audio:
+  frame_ms: 30
+  max_utterance_seconds: 30
+  mic_name_contains: ''
+  min_gate_rms: 40
+  min_voiced_seconds: 0.2
+  mute_mic_while_speaking: false
+  noise_calib_seconds: 1.0
+  noise_gate_multiplier: 1.2
+  preroll_ms: 300
+  sample_rate: 16000
+  silence_ms: 700
+  start_frames: 4
+  vad_aggressiveness: 2
+avatar:
+  fps: 60
+  margin: 24
+  size: 260
+  body: robot
+  glasses: none
+  headwear: headphones
+  theme: cyber_blue
+camera:
+  enabled: true
+  fps: 15
+  height: 480
+  index: 0
+  retry_seconds: 10
+  width: 640
+groq:
+  connect_timeout: 5
+  max_5xx_retries: 2
+  max_backoff_seconds: 60
+  max_requests_per_minute: 25
+  read_timeout: 30
+hotkeys:
+  enabled: true
+  mode: f9
+  pause: f8
+  ptt: f7
+  quit: ctrl+shift+q
+  recalibrate: f10
+llm:
+  max_tokens: 400
+  proactive_max_tokens: 90
+  temperature: 0.6
+memory:
+  max_turns: 6
+models:
+  action: openai/gpt-oss-20b
+  action_fallback: openai/gpt-oss-120b
+  chat: openai/gpt-oss-120b
+  chat_fallback: qwen/qwen3.8-27b
+  stt: whisper-large-v3
+  vision: qwen/qwen3.8-27b
+  vision_fallback: ''
+modes:
+  exam_rate_pct: 10
+  slow_rate_pct: -15
+  street_rate_pct: 0
+notes:
+  auto_log: true
+  enabled: true
+  folder: notes
+proactive:
+  confusion_cooldown: 90
+  confusion_seconds: 5
+  distraction_cooldown: 180
+  distraction_seconds: 20
+  dnd_minutes: 30
+  enabled: true
+  fatigue_cooldown: 900
+  fatigue_seconds: 120
+  feedback_window: 90
+  idle_cooldown: 120
+  idle_seconds: 10
+  max_cooldown: 600
+  min_gap_between: 20
+  quiet_after_user_speech: 15
+screen:
+  always_send: false
+  focus_crop: true
+  focus_height: 900
+  focus_width: 1440
+  dhash_distance: 4
+  jpeg_quality: 90
+  mask_avatar: true
+  max_bytes: 4000000
+  max_side: 1568
+  reuse_window_seconds: 60
+stt:
+  google_language: tr-TR
+  language: tr
+  min_seconds: 0.4
+tts:
+  voice: tr-TR-AhmetNeural
+  rate_pct: -1
+vision:
+  calibration_seconds: 5
+  confusion:
+    enter: 0.55
+    exit: 0.35
+    w_brow_down: 0.45
+    w_brow_up: 0.15
+    w_lean: 0.15
+    w_squint: 0.25
+    z_dead: 1.5
+    z_full: 4.0
+  distraction:
+    enter: 0.6
+    exit: 0.35
+    gaze_away_z: 6.0
+    head_away_z: 6.0
+    ignore_absent_seconds: 60
+    tau_seconds: 3.0
+  ema_alpha: 0.35
+  fatigue:
+    blink_closed: 0.5
+    blink_open: 0.35
+    enter: 0.6
+    exit: 0.4
+    long_closure_seconds: 0.5
+    long_full_count: 3
+    long_window_seconds: 120
+    min_window_seconds: 30
+    rate_high: 30
+    rate_normal: 17
+    w_long: 0.5
+    w_rate: 0.5
+    window_seconds: 60
+  min_calibration_samples: 20
+  min_std_angle: 3.0
+  min_std_blend: 0.05
+  min_std_depth: 1.0
+  min_std_gaze: 0.08
