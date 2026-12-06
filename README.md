@@ -36,6 +36,18 @@ Hedef: Windows 10/11, Python 3.10–3.12, GPU gerekmez. Linux/macOS için de yaz
 - **Proaktif yardım:** Kafan karışırsa, dikkatin dağılırsa veya yorulursan (bekleme süreleriyle) nazikçe konuşur.
 - **Çoklu API anahtarı:** round-robin, 429'da otomatik sıradaki anahtara geçiş.
 
+## Ekran görüntüleri
+
+<p align="center">
+  <img src="docs/screenshots/launcher-panel.png" alt="Hoca Başlangıç Paneli ve Avatar Stüdyosu" width="720"><br>
+  <em>Başlangıç Paneli: kişilik, ses, kamera/proaktif anahtarları ve canlı önizlemeli Avatar Stüdyosu</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/avatar-hud.png" alt="Hoca avatarı konuşurken" width="260"><br>
+  <em>Masaüstü avatarı (konuşuyor durumu)</em>
+</p>
+
 ## Mimari
 
 ```
